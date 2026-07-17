@@ -22,7 +22,7 @@ Here you can find some information about the projects I would like to carry out,
 
 ### ❌ Projects 2025 (closed)
 7. [Blaise Pascal Quantum Challenge](https://www.agorize.com/en/challenges/blaisepascalquantumchallenge2025?lang=en). Prized contest issued by [Pasqal](https://www.pasqal.com/]) 💵 🧑🏻‍💻 👎🏻 🚫.
-8. Development of a Machine Learning Tool for a CMO 💼 👍🏻 💵 🧑🏻‍💻 (extended to 2026).
+8. Development of a Machine Learning Tool for a CMO 💼 👍🏻 💵 🧑🏻‍💻 🚫 (extended to 2026, now closed).
 
 ### ✅ Projects 2026 (open)
 9. Quantum-tinyC: Intermediate Representations with the quantum equivalent of the [Bhöm-Jacopini theorem](https://en.wikipedia.org/wiki/Structured_program_theorem) 🧑🏻‍💻
